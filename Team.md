@@ -1,11 +1,11 @@
 ## Team lead
 
 - Jyrki Leppä
-- Samu Heiskanen
+- Samu Heiskanen, Music
 
 ## Programmers
 
-- Lauri Ojansivu (xet7)
+- Lauri Ojansivu (xet7), Open Source/Javascript/servers
 - Juha Tikka, Unity programmer
 
 ## Graphics Design
@@ -17,7 +17,3 @@
 
 - Toni Harinen, Godot programmer
 - Juha Myller
-
-## Music
-
-- Samu Heiskanen
