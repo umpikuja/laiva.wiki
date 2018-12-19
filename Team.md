@@ -11,11 +11,11 @@
 ## Graphics Design
 
 - Jimi Alppimaa, cartoon drawings
-- Eero Muikku
+- Eero Muikku, Godot programmer
 
 ## Story and puzzles
 
-- Toni Harinen
+- Toni Harinen, Godot programmer
 - Juha Myller
 
 ## Music
