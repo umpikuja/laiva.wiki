@@ -1,6 +1,7 @@
 ## Team lead
 
 - Jyrki Leppä
+- Samu Heiskanen
 
 ## Programmers
 
