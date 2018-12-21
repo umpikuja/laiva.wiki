@@ -1,0 +1,8 @@
+## 2018-12-19
+
+- First meeting.
+- Created wiki pages roadmap, team, contact. Jimi did draw some concept art, they are at this repo.
+- During holidays, some look at Godot how to use that for programming.
+- Team working roles, ideas etc can change.
+- License is not decided yet. First we need to see do we get anything useful done.
+- Next meeting is sometime next year 2019.
