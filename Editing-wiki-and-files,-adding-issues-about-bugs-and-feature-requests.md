@@ -12,10 +12,12 @@ Wiki pages you can edit directly, if you create GitHub account.
 
 2. For developers, if you don't have GitHub account, [Sign Up to GitHub](https://github.com)
 
-3. [Feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow)
+3. [In Finnish: Git perusteet](https://git-scm.com/book/fi/v1/Alkusanat-Gitin-perusteet)
 
-4. [Fork](https://help.github.com/articles/fork-a-repo/) this laiva repo. You can modify your for example with webbrowser, git CLI commands, [Godot](https://godotengine.org) or [Visual Studio Code](https://code.visualstudio.com)
+4. [Feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow)
 
-5. Create separate feature branch if required
+5. [Fork](https://help.github.com/articles/fork-a-repo/) this laiva repo. You can modify your for example with webbrowser, git CLI commands (), [Godot](https://godotengine.org) or [Visual Studio Code](https://code.visualstudio.com)
 
-6. [Create pull request from a fork](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) to send your changes as pull request.
+6. Create separate feature branch if required
+
+7. [Create pull request from a fork](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) to send your changes as pull request.
