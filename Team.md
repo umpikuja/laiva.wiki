@@ -1,12 +1,13 @@
+Note: Team roles, members etc could change later.
+
 ## Team lead
 
 - Jyrki Leppä
 - Samu Heiskanen, Music
 
-## Programmers
+## Server Admin
 
-- Lauri Ojansivu (xet7), Open Source/Javascript/servers
-- Juha Tikka, Unity programmer
+- Lauri Ojansivu (xet7)
 
 ## Graphics Design
 
@@ -17,3 +18,7 @@
 
 - Toni Harinen, Godot programmer
 - Juha Myller
+
+## Programmers
+
+- Juha Tikka, Unity programmer
