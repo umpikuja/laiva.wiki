@@ -1,3 +1,7 @@
+## Bugs and Feature Requests
+
+[Please add new issue](https://github.com/umpikuja/laiva/issues)
+
 ## Wiki
 
 Wiki pages you can edit directly, if you create GitHub account.
