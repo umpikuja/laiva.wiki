@@ -7,7 +7,7 @@ Note: Team roles, members etc could change later.
 
 ## Server Admin
 
-- Lauri Ojansivu (xet7)
+- Lauri Ojansivu ([xet7](https://github.com/xet7))
 
 ## Graphics Design
 
