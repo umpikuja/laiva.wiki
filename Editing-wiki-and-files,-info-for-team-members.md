@@ -1,0 +1,17 @@
+## Wiki
+
+Wiki pages you can edit directly, if you create GitHub account.
+
+## Files
+
+1. For artists, if you don't want to learn GitHub, just send your files as attachments to x@xet7.org so Lauri will add them to git.
+
+2. For developers, if you don't have GitHub account, [Sign Up to GitHub](https://github.com)
+
+3. [Feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow)
+
+4. [Fork](https://help.github.com/articles/fork-a-repo/) this laiva repo. You can modify your for example with webbrowser, git CLI commands, [Godot](https://godotengine.org) or [Visual Studio Code](https://code.visualstudio.com)
+
+5. Create separate feature branch if required
+
+6. [Create pull request from a fork](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) to send your changes as pull request.
