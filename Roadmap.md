@@ -4,7 +4,7 @@
 - one room (level)
   - one A4 background drawing in 2D cartoon style
   - objects to other A4 papers without background
-- steps to makin level
+- steps to making level
   - scan A4 to computer as png image
   - in Inscape convert bitmap to vector graphics
   - save as .svg files
