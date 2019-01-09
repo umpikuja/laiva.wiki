@@ -12,4 +12,4 @@
 - Introduction, and some new member added to team. Add team members to chat.
 - TODO:
   - [Join Chat](https://github.com/umpikuja/laiva/wiki/Contact)
-  - Comic Group: think what to do in game
+  - Comic Drawing Group: think what to do in game
