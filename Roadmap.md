@@ -21,6 +21,7 @@
 
 - you wake up in lowest level of big boat
 - coal storage (Finnish: hiilivarasto)
+- low level of light, gameplay segment: create more light (using coal?)
 
 ## Level 2
 
