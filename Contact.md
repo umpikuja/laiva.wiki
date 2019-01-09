@@ -1,5 +1,9 @@
 ## Mailing list
 
+### Game project is part of Diku
+
+http://www.pkmielenterveydentuki.fi/diku-hanke
+
 ### Adding/removing member to mailing list
 
 Send email to x@xet7.org (Lauri Ojansivu)
