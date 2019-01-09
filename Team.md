@@ -3,7 +3,11 @@ Note: Team roles, members etc could change later.
 ## Team lead
 
 - Jyrki Leppä
-- Samu Heiskanen, Music
+- Samu Heiskanen, Music + Sounds
+
+## Music + Sounds
+
+- Ilari Mustonen
 
 ## Server Admin
 
@@ -12,7 +16,7 @@ Note: Team roles, members etc could change later.
 ## Graphics Design
 
 - Jimi Alppimaa, cartoon drawings
-- Eero Muikku, Godot programmer
+- Eero Muikku, Godot programmer, Music + Sound
 
 ## Story and puzzles
 
@@ -22,3 +26,4 @@ Note: Team roles, members etc could change later.
 ## Programmers
 
 - Juha Tikka, Unity programmer
+- Jani Torvinen
