@@ -33,11 +33,11 @@
 
 ## Level 4
 
-- cabin (asuin hyttin)
+- cabin (asuinhytti)
 
 ## Level 5
 
-- radio cabin (radio hytti)
+- radio cabin (radiohytti)
 
 
 
