@@ -10,6 +10,10 @@
 ## 2019-01-09
 
 - Introduction, and some new member added to team. Add team members to chat.
+- Eero made some break collecting game, but it needs laiva graphics
 - TODO:
   - [Join Chat](https://github.com/umpikuja/laiva/wiki/Contact)
   - Comic Drawing Group: think what to do in game
+  - Music? Hiilikellari, what effects etc?
+  - Toni: Puzzle name game, open lock etc, Godot GDScript
+  - Looking at Godot, and what code scripts to use for different functionality, add example code to repo, please add links to wiki etc
