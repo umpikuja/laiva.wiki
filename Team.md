@@ -27,3 +27,7 @@ Note: Team roles, members etc could change later.
 
 - Juha Tikka, Unity programmer
 - Jani Torvinen
+
+## QA
+
+- Olli Väyrynen
