@@ -9,4 +9,4 @@
 
 ## 2019-01-09
 
-- Introduction, and some new member added to team.
+- Introduction, and some new member added to team. Add team members to chat.
