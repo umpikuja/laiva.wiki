@@ -1,8 +1,8 @@
-## Mailing list
-
-### Game project is part of Diku
+## Game is part of Diku project
 
 http://www.pkmielenterveydentuki.fi/diku-hanke
+
+## Mailing list
 
 ### Adding/removing member to mailing list
 
