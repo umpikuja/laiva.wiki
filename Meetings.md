@@ -17,4 +17,4 @@
   - Music? Hiilikellari, what effects etc?
   - Toni: Puzzle name game, open lock etc, Godot GDScript
   - Looking at Godot, and what code scripts to use for different functionality, add example code to repo, please add links to wiki etc
-  - Anyone: Add puzzle ideas to wiki
+  - Anyone: Add puzzle ideas to wiki, etc all kinds of ideas and brainstorming, without limiting or selecting in any way yet
