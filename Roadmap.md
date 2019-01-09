@@ -9,13 +9,13 @@
   - in Inscape convert bitmap to vector graphics
   - save as .svg files
   - use Godot to add action moving objects
-- Maybe something similar playability [like in this game](https://carraca.itch.io/zoe-and-the-polypantheon-final)
 
 ## Story
 
 - family friendly story
 - no violence, guns etc
-- puzzles etc
+- puzzles etc, something similar playability [like in this game](https://carraca.itch.io/zoe-and-the-polypantheon-final)
+
 
 ## Level 1
 
