@@ -6,3 +6,7 @@
 - Team working roles, ideas etc can change.
 - License is not decided yet. First we need to see do we get anything useful done.
 - Next meeting is sometime next year 2019.
+
+## 2019-01-09
+
+- Introduction, and some new member added to team.
