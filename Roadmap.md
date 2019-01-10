@@ -22,21 +22,21 @@
 - you wake up in lowest level of big boat
 - coal storage (Finnish: hiilivarasto)
 - low level of light, gameplay segment: create more light (using coal?)
-_- Athmosperic sounds for sea to crate immersion being in ship ?_
-_- How about movable light source to reveal objects ?_
+- _Athmosperic sounds for sea to crate immersion being in ship ?_
+- _How about movable light source to reveal objects ?_
 
 ## Level 2
 
 - boiler room (Finnish: kattilahuone)
-_- Igniting fire ?_
-_- Fixing some steam leaks ?_
+- _Igniting fire ?_
+- _Fixing some steam leaks ?_
 
 ## Level 3
 
 - machine room (konehuone)
-_- Reroute steam pipes puzzle ?_
-_- Fixing fly wheels or pistons?_
-_- Steam machinerys sound ?_
+- _Reroute steam pipes puzzle ?_
+- _Fixing fly wheels or pistons?_
+- _Steam machinerys sound ?_
 
 ## Level 4
 
@@ -45,8 +45,8 @@ _- Steam machinerys sound ?_
 ## Level 5
 
 - radio cabin (radiohytti)
-_- Tuning in right frequency ?_
-_- Radio sound untuned, and tuned ?_
+- _Tuning in right frequency ?_
+- _Radio sound untuned, and tuned ?_
 
 
 
