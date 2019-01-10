@@ -16,9 +16,9 @@ Note: Team roles, members etc could change later.
 ## Graphics Design
 
 - Jimi Alppimaa, cartoon drawings
-- Eero Muikku, Godot programmer, Music + Sound
+- Eero Muikku, Godot programmer, Music + Sounds, Story and Puzzles
 
-## Story and puzzles
+## Story and Puzzles
 
 - Toni Harinen, Godot programmer
 - Juha Myller
