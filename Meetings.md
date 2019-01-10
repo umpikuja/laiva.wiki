@@ -10,7 +10,7 @@
 ## 2019-01-09
 
 - Introduction, and some new member added to team. Add team members to chat.
-- Eero made some bread collecting game, but it needs laiva graphics for collecting coal. _Eero can you add your game, with some self-made graphics to Git repo?_
+- Eero made some bread collecting game, but it needs laiva graphics for collecting coal. _Eero can you add your game with only your own self-made graphics to Git repo?_
 - TODO:
   - [Join Chat](https://github.com/umpikuja/laiva/wiki/Contact)
   - Comic Drawing Group: think what to do in game
