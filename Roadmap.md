@@ -44,6 +44,7 @@
 ## Level 4
 
 - cabin (asuinhytti)
+- _some previous cartoon characters could be in different cabins?_
 
 ## Level 5
 
