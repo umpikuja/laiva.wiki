@@ -15,6 +15,10 @@
 - family friendly story
 - no violence, guns etc
 - puzzles etc, something similar playability [like in this game](https://carraca.itch.io/zoe-and-the-polypantheon-final)
+- 70's time era, corours, fachion, props. etc. Boarderline absolite steam ship.
+- Child protagonista. Around 10-12 years old. Kind of smartass, or streetwise. Playing hide or seek, or scared some reason, and ends up in ship. Ship leaves port whitout knowing kid being a board.
+- Kid will be scared, and may thinks that ship is hautend. (all the crew is in mess hall, and all kind of steam sounds etc.)
+- Then crew needs to figure out how to return kiddo.
 
 
 ## Level 1
@@ -33,6 +37,7 @@
 - boiler room (Finnish: kattilahuone)
 - _Igniting fire ?_
 - _Fixing some steam leaks ?_
+- Pressure gauge management. Adjusting right amount. Not toomuch or not enough.
 
 ## Level 3
 
@@ -45,6 +50,7 @@
 
 - cabin (asuinhytti)
 - _some previous cartoon characters could be in different cabins?_
+- Huge rat around 10kg scaring kiddo, but cat is coming to rescue, unfortunately cat is only around 8kg. lol.
 
 ## Level 5
 
