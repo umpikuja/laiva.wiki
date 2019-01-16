@@ -19,3 +19,16 @@
   - Toni: Puzzle name game, open lock etc, Godot GDScript
   - Looking at Godot, and what code scripts to use for different functionality, add example code to repo, please add links to wiki etc
   - Anyone: Add puzzle ideas to wiki, etc all kinds of ideas and brainstorming, without limiting or selecting in any way yet
+
+## 2019-01-16
+
+- Saku added to the team.
+- Proposals for Hiilikellari music.
+- Checked Eero's Godot scripts.
+- TODO:
+  - Ilari designs music and sounds for Hiilikellari.
+  - Saku designs music, sounds and Godot controls.
+  - Toni: Puzzle name game, open lock etc, Godot GDScript.
+  - Comic Drawing Group: think what to do in game.
+  - Eero researches programming at this project. Also thinks about the story and theme music.
+  - Anyone : Add ideas about sound effects. Also all kinds of ideas and brainstorming. Remember to chat.
