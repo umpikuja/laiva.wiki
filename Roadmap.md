@@ -15,25 +15,32 @@
 - family friendly story
 - no violence, guns etc
 - puzzles etc, something similar playability [like in this game](https://carraca.itch.io/zoe-and-the-polypantheon-final)
-- 70's time era, corours, fachion, props. etc. Boarderline absolite steam ship.
-- Child protagonista. Around 10-12 years old. Kind of smartass, or streetwise. Playing hide or seek, or scared some reason, and ends up in ship. Ship leaves port whitout knowing kid being a board.
-- Kid will be scared, and may thinks that ship is hautend. (all the crew is in mess hall, and all kind of steam sounds etc.)
+- 70's time era, colours, fashion, props. etc. Borderline absolute steam ship.
+- Child protagonista. Around 10-12 years old. Kind of smartass, or streetwise. Playing hide or seek, or scared some reason, and ends up in ship. Ship leaves port without knowing kid being a board.
+- Kid will be scared, and may thinks that ship is haunted. (all the crew is in mess hall, and all kind of steam sounds etc.)
 - Then crew needs to figure out how to return kiddo.
+
+- Protagonist idea #2
+- Young adult. Around 20~ years old. Relaxed, honest and new on the ship. Likes boats and is excited to be travelling the world. Slips because of wet floor/ship tilting, falls through a hatch to the coal storage and loses consciousness. When he wakes up it's dark, and the hatch where he fell from is closed. The character stands up in a slight dizzy and wonders about what happened. 
 
 
 ## Level 1
 
 - you wake up in lowest level of big boat
+- coal storage and boiler can be in the same room
 - coal storage (Finnish: hiilivarasto)
 - low level of light, gameplay segment: create more light (using coal?)
 - _Atmospheric sounds for sea to create immersion being in ship ?_
 - _How about movable light source to reveal objects ?_
-- _Door could be blocked by a pile of coal and/or it could be stuck ?_
-- _Need to find a shovel to move the coal. It could be in 2-3 pieces and you'd have to combine them to make the shovel ?_
-- _If door is stuck, need to find a metal bar, a crowbar, or use the shovel to help in opening it ?_
+
+- _Protagonist #2_
+- Door could be blocked by a pile of coal and/or it could be stuck
+- Need to find a shovel to move the coal. It could be in 2-3 pieces and you'd have to combine them to make the shovel
+- If door is stuck, need to find a metal bar, a crowbar, or use the shovel to help in opening it
 
 ## Level 2
 
+- coal storage and boiler can be in the same room
 - boiler room (Finnish: kattilahuone)
 - _Igniting fire ?_
 - _Fixing some steam leaks ?_
