@@ -19,8 +19,7 @@
 - Child protagonista. Around 10-12 years old. Kind of smartass, or streetwise. Playing hide or seek, or scared some reason, and ends up in ship. Ship leaves port without knowing kid being a board.
 - Kid will be scared, and may thinks that ship is haunted. (all the crew is in mess hall, and all kind of steam sounds etc.)
 - Then crew needs to figure out how to return kiddo.
-
-- Protagonist idea #2
+- ---Protagonist idea #2---
 - Young adult. Around 20~ years old. Relaxed, honest and new on the ship. Likes boats and is excited to be travelling the world.
  - Slips because of wet floor/ship tilting, falls through a hatch to the coal storage and loses consciousness. When he wakes up it's dark, and the hatch where he fell from is closed. The character stands up in a slight dizzy and wonders about what happened. 
 
@@ -33,8 +32,7 @@
 - low level of light, gameplay segment: create more light (using coal?)
 - _Atmospheric sounds for sea to create immersion being in ship ?_
 - _How about movable light source to reveal objects ?_
-
-- _Protagonist #2_
+- ---Protagonist #2---
 - Room is dark, and player needs to navigate to the light switch to turn on the light.
 - After light turns on, the protagonist realizes where he is and that the door is blocked by a pile of coal.
 - Need to find a shovel to move the coal. It could be in 2-3 pieces and you'd have to combine them to make the shovel.
