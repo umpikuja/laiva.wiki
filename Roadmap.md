@@ -58,6 +58,7 @@
 - _Tuning in right frequency ?_
 - _Radio sound untuned, and tuned ?_
 - _Some funny sounds, like C64 cassette sound, 14k modem, unexpected sounds?_
+- Finding right tubes for Tube Radio
 
 
 
