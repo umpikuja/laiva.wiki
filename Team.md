@@ -8,6 +8,7 @@ Note: Team roles, members etc could change later.
 ## Music + Sounds
 
 - Ilari Mustonen
+- Saku Vesamäki
 
 ## Server Admin
 
