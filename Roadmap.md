@@ -21,7 +21,8 @@
 - Then crew needs to figure out how to return kiddo.
 
 - Protagonist idea #2
-- Young adult. Around 20~ years old. Relaxed, honest and new on the ship. Likes boats and is excited to be travelling the world. Slips because of wet floor/ship tilting, falls through a hatch to the coal storage and loses consciousness. When he wakes up it's dark, and the hatch where he fell from is closed. The character stands up in a slight dizzy and wonders about what happened. 
+- Young adult. Around 20~ years old. Relaxed, honest and new on the ship. Likes boats and is excited to be travelling the world.
+ - Slips because of wet floor/ship tilting, falls through a hatch to the coal storage and loses consciousness. When he wakes up it's dark, and the hatch where he fell from is closed. The character stands up in a slight dizzy and wonders about what happened. 
 
 
 ## Level 1
@@ -34,9 +35,11 @@
 - _How about movable light source to reveal objects ?_
 
 - _Protagonist #2_
-- Door could be blocked by a pile of coal and/or it could be stuck
-- Need to find a shovel to move the coal. It could be in 2-3 pieces and you'd have to combine them to make the shovel
-- If door is stuck, need to find a metal bar, a crowbar, or use the shovel to help in opening it
+- Room is dark, and player needs to navigate to the light switch to turn on the light.
+- After light turns on, the protagonist realizes where he is and that the door is blocked by a pile of coal.
+- Need to find a shovel to move the coal. It could be in 2-3 pieces and you'd have to combine them to make the shovel.
+- After moving the coal if door is stuck, need to find a metal bar, a crowbar, or use the shovel to help in opening it.
+- The puzzles could be simple, moving crates to climb, items could be a little bit hidden so observing the level would be important, learning to pick up and use objects.
 
 ## Level 2
 
