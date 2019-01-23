@@ -35,6 +35,6 @@
 
 ## 2019-01-23
 
-- DOTO:
+- TODO:
  - Needed graphics: Coal pile, 3 different sizes. glow for coal oven
  - Needed sounds: Electric noise for lamp, fire, digging, steps, sea, ship swinging
