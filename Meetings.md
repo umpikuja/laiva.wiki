@@ -32,3 +32,9 @@
   - Comic Drawing Group: think what to do in game.
   - Eero researches programming at this project. Also thinks about the story and theme music.
   - Anyone : Add ideas about sound effects. Also all kinds of ideas and brainstorming. Remember to chat.
+
+## 2019-01-23
+
+- DOTO:
+ - Needed graphics: Coal pile, 3 different sizes. glow for coal oven
+ - Needed sounds: Electric noise for lamp, fire, digging, steps, sea, ship swinging
