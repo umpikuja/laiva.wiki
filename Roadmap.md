@@ -27,8 +27,8 @@
 ## Level 1
 
 - you wake up in lowest level of big boat
-- coal storage and boiler can be in the same room
-- coal storage (Finnish: hiilivarasto)
+- coal storage and boiler in the same room
+- coal storage and boiler (Finnish: hiilivarasto & kattila)
 - low level of light, gameplay segment: create more light (using coal?)
 - _Atmospheric sounds for sea to create immersion being in ship ?_
 - _How about movable light source to reveal objects ?_
@@ -41,26 +41,18 @@
 
 ## Level 2
 
-- coal storage and boiler can be in the same room
-- boiler room (Finnish: kattilahuone)
-- _Igniting fire ?_
-- _Fixing some steam leaks ?_
-- Pressure gauge management. Adjusting right amount. Not toomuch or not enough.
-
-## Level 3
-
 - machine room (konehuone)
 - _Reroute steam pipes puzzle ?_
 - _Fixing fly wheels or pistons?_
 - _Steam machinerys sound ?_
 
-## Level 4
+## Level 3
 
 - cabin (asuinhytti)
 - _some previous cartoon characters could be in different cabins?_
 - Huge rat around 10kg scaring kiddo, but cat is coming to rescue, unfortunately cat is only around 8kg. lol.
 
-## Level 5
+## Level 4
 
 - radio cabin (radiohytti)
 - _Tuning in right frequency ?_
