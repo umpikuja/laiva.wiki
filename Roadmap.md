@@ -15,11 +15,14 @@
 - family friendly story
 - no violence, guns etc
 - puzzles etc, something similar playability [like in this game](https://carraca.itch.io/zoe-and-the-polypantheon-final)
+
+## Protagonista ideas
+Idea 1
 - 70's time era, colours, fashion, props. etc. Borderline absolute steam ship.
 - Child protagonista. Around 10-12 years old. Kind of smartass, or streetwise. Playing hide or seek, or scared some reason, and ends up in ship. Ship leaves port without knowing kid being a board.
 - Kid will be scared, and may thinks that ship is haunted. (all the crew is in mess hall, and all kind of steam sounds etc.)
 - Then crew needs to figure out how to return kiddo.
-- ---Protagonist idea #2---
+Idea 2
 - Young adult. Around 20~ years old. Relaxed, honest and new on the ship. Likes boats and is excited to be travelling the world.
  - Slips because of wet floor/ship tilting, falls through a hatch to the coal storage and loses consciousness. When he wakes up it's dark, and the hatch where he fell from is closed. The character stands up in a slight dizzy and wonders about what happened. 
 
