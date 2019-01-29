@@ -48,16 +48,21 @@ Idea 2
 
 ## Level 2
 
-- machine room (konehuone)
+- machine room (konehuone) and stairway (porraskäytävä) unlocked
 - _Reroute steam pipes puzzle ?_
 - _Fixing fly wheels or pistons?_
 - _Steam machinerys sound ?_
+- ---Protagonist #2---
+- Something prevents going upstairs yet. Missing key? Frozen lock? Something wrong with stairs?
 
 ## Level 3
 
-- cabin (asuinhytti)
+- cabin (asuinhytti) and deck (kansi) unlocked
 - _some previous cartoon characters could be in different cabins?_
 - Huge rat around 10kg scaring kiddo, but cat is coming to rescue, unfortunately cat is only around 8kg. lol.
+- ---Protagonist #2---
+- Only the mid-backside of the deck is open, can't go on the front.
+- On the far back is the cabin and in the middle is entrance to the mid-ship (torppa), which is blocked/locked somehow.
 
 ## Level 4
 
