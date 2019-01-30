@@ -21,7 +21,6 @@ Note: Team roles, members etc could change later.
 
 ## Story and Puzzles
 
-- Toni Harinen, Godot programmer
 - Juha Myller
 
 ## Programmers
