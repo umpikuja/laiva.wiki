@@ -39,3 +39,13 @@
  - Needed graphics: Coal pile, 3 different sizes. glow for coal oven
  - Needed sounds: Electric noise for lamp, fire, digging, steps, sea, ship swinging
  - Needed animations: Walking, Digging
+
+## 2019-02-06
+
+-Conversations about changing development platform from GODOT to UNITY
+-Do we try using 3d or some fake 3d
+-
+
+
+-TODO:
+ - More illustrations from our artist.
