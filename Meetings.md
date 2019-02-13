@@ -49,3 +49,10 @@
 
 - TODO:
  - More illustrations from our artist.
+
+## 2019-02-13
+
+- Last meet of the month, next one will be in march (date to be announced (maybe 6.3)).
+- Need to decide whether to continue using godot or switch to unity3d.
+- Checked out a few html5 games and talked about ideas. 
+- Jimi brought a blueprint of the ship to be looked at to help visualizing the area the game takes place in.
